@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>ClimateX</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>🌍 ClimateX</h1>
+
+<input id="city" placeholder="Enter city">
+<button onclick="searchWeather()">Search</button>
+<button onclick="getLocationWeather()">📍 Location</button>
+
+<div class="weather-card">
+
+<h2 id="location"></h2>
+<img id="icon">
+
+<p id="temp"></p>
+<p id="condition"></p>
+<p id="humidity"></p>
+<p id="wind"></p>
+<p id="aqi"></p>
+
+</div>
+
+<h2>3 Day Forecast</h2>
+
+<div class="forecast">
+
+<div class="day">
+<p id="day1"></p>
+<img id="icon1">
+<p id="temp1"></p>
+</div>
+
+<div class="day">
+<p id="day2"></p>
+<img id="icon2">
+<p id="temp2"></p>
+</div>
+
+<div class="day">
+<p id="day3"></p>
+<img id="icon3">
+<p id="temp3"></p>
+</div>
+
+</div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
